@@ -4,6 +4,8 @@
 
 **The operating standard every Pacific Watch detection follows, from research to release to maintenance.**
 
+**[Project site →](https://jennafrank.github.io/pacific-watch-detection-engineering/)**
+
 ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-FF1493?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0d1117)
 ![Defender for Endpoint](https://img.shields.io/badge/Defender_for_Endpoint-FF1493?style=flat-square&labelColor=0d1117)
 ![KQL](https://img.shields.io/badge/KQL-FF1493?style=flat-square&labelColor=0d1117)

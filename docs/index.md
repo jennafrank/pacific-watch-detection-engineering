@@ -100,6 +100,12 @@ From the card:
 
 ---
 
+## How I used AI
+
+I used Claude (Anthropic) to help draft, format and build parts of this project. I made the decisions and checked the results.
+
+---
+
 ## Read more
 
 - [The card, in Markdown](https://github.com/jennafrank/pacific-watch-detection-engineering/blob/main/card/detection-build-card.md) — all nine sections
